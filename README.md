@@ -1,4 +1,4 @@
-# 🏦 Corporate Bankruptcy Prediction Engine — Kaggle Rank 1
+# Corporate Bankruptcy Prediction Engine — Kaggle Rank 1
 
 **Data Mining Final Project | Purdue University**
 
